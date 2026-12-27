@@ -204,6 +204,7 @@
                             </div>
                             <div class="mockup-tabs">
                                 <button class="mockup-tab active" onclick="switchMockupTab('dashboard')">🎛️ Dashboard</button>
+                                <button class="mockup-tab" onclick="switchMockupTab('flipbook')">✨ 3D Flipbook</button>
                                 <button class="mockup-tab" onclick="switchMockupTab('reader')">📖 Reader</button>
                                 <button class="mockup-tab" onclick="switchMockupTab('ocr')">🔍 OCR</button>
                                 <button class="mockup-tab" onclick="switchMockupTab('watermark')">💧 Watermark</button>
@@ -212,7 +213,10 @@
                         </div>
                         <div class="mockup-body" style="position: relative; aspect-ratio: 16/10; overflow: hidden;">
                             <div id="mockup-dashboard-view" class="mockup-view active" style="width: 100%; height: 100%; display: flex;">
-                                <img src="assets/screenshots/dashboard.png" alt="Docentra Offline PDF Suite Windows Dashboard" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <img src="assets/screenshots/dashboard_v107.png" alt="Docentra Offline PDF Suite v1.0.7 Windows Control Center" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                            </div>
+                            <div id="mockup-flipbook-view" class="mockup-view" style="width: 100%; height: 100%; display: none;">
+                                <img src="assets/screenshots/flipbook_v107.png" alt="Docentra PDF to 3D Flipbook Studio & Standalone HTML Export" style="width: 100%; height: 100%; object-fit: cover; display: block;">
                             </div>
                             <div id="mockup-reader-view" class="mockup-view" style="width: 100%; height: 100%; display: none;">
                                 <img src="assets/screenshots/pdf_reader.png" alt="Docentra Multi-Tabbed Offline PDF Reader" style="width: 100%; height: 100%; object-fit: cover; display: block;">
@@ -454,6 +458,88 @@
                     </div>
                 </div>
             </div>
+        </section>
+
+        <!-- ===================== VISUAL PRODUCT SHOWCASE (v1.0.7) ===================== -->
+        <section id="visual-showcase" class="visual-showcase" style="padding: 84px 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="badge">v1.0.7 Visual Tour</span>
+                    <h2>Explore Docentra PDF Suite in Action</h2>
+                    <p>Real Windows desktop captures of all 20 offline tools — click any slide to inspect in full resolution.</p>
+                </div>
+                <div id="docentra-showcase-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; margin-top: 36px;">
+                    <figure class="showcase-card" onclick="openDocentraLightbox(0)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/01_Cover_Docentra_PDF_Suite.jpg" alt="Docentra PDF Suite v1.0.7 Offline PDF Editor, Converter & 3D Flipbook" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">01 • Control Center &amp; 20 Offline Tools</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(1)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/02_All_20_Pro_Tools.jpg" alt="All 20 Built-In PDF & Document Tools in Docentra v1.0.7" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">02 • Complete 20-Tool Workspace &amp; 10 Languages</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(2)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/03_3D_Flipbook_And_Catalog.jpg" alt="PDF to 3D Flipbook Studio & Interactive Catalog Builder" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">03 • 3D Flipbook Studio &amp; Interactive HTML Catalogs</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(3)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/04_Convert_And_Local_OCR.jpg" alt="Bi-Directional Office Converter & Offline Local Windows OCR" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">04 • Office Converter &amp; 100% Local OCR</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(4)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/05_Merge_Split_Sign_Edit.jpg" alt="Merge, Split, Sign, Compress & Brand PDFs Offline" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">05 • Merge, Split, Sign, Compress &amp; Compare</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(5)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/06_Privacy_AES_And_DLP.jpg" alt="AES Password Encryption & Corporate DLP Metadata Cleaner" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">06 • AES Security &amp; Corporate DLP Metadata Cleaner</figcaption>
+                    </figure>
+                    <figure class="showcase-card" onclick="openDocentraLightbox(6)" style="margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: zoom-in; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 14px 32px rgba(37,99,235,0.14)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 16px rgba(15,23,42,0.05)'">
+                        <img src="assets/showcase/07_Why_Docentra_No_Subscription.jpg" alt="One-Time Desktop PDF Suite vs Monthly Cloud Subscriptions" loading="lazy" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;">
+                        <figcaption style="padding: 14px 18px; font-size: 0.94rem; font-weight: 600; color: #0f172a;">07 • One-Time License vs. Cloud Subscriptions</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <!-- Lightbox Modal -->
+            <div id="docentra-lightbox" onclick="if(event.target===this)closeDocentraLightbox()" style="display:none; position:fixed; inset:0; z-index:9999; background:rgba(2,6,23,0.92); align-items:center; justify-content:center; padding:24px;">
+                <button type="button" onclick="closeDocentraLightbox()" aria-label="Close" style="position:fixed; top:20px; right:24px; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.25); background:rgba(15,23,42,0.85); color:#fff; font-size:24px; cursor:pointer;">&times;</button>
+                <button type="button" onclick="stepDocentraLightbox(-1)" aria-label="Previous" style="position:fixed; left:20px; top:50%; transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,0.25); background:rgba(15,23,42,0.85); color:#fff; font-size:26px; cursor:pointer;">&#8249;</button>
+                <img id="docentra-lightbox-img" src="" alt="Docentra PDF Suite Preview" style="max-width:92vw; max-height:86vh; border-radius:14px; box-shadow:0 24px 64px rgba(0,0,0,0.6);">
+                <button type="button" onclick="stepDocentraLightbox(1)" aria-label="Next" style="position:fixed; right:20px; top:50%; transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,0.25); background:rgba(15,23,42,0.85); color:#fff; font-size:26px; cursor:pointer;">&#8250;</button>
+            </div>
+            <script>
+                (function(){
+                    var slides = [
+                        'assets/showcase/01_Cover_Docentra_PDF_Suite.jpg',
+                        'assets/showcase/02_All_20_Pro_Tools.jpg',
+                        'assets/showcase/03_3D_Flipbook_And_Catalog.jpg',
+                        'assets/showcase/04_Convert_And_Local_OCR.jpg',
+                        'assets/showcase/05_Merge_Split_Sign_Edit.jpg',
+                        'assets/showcase/06_Privacy_AES_And_DLP.jpg',
+                        'assets/showcase/07_Why_Docentra_No_Subscription.jpg'
+                    ];
+                    var idx = 0;
+                    window.openDocentraLightbox = function(i){
+                        idx = i;
+                        var lb = document.getElementById('docentra-lightbox');
+                        document.getElementById('docentra-lightbox-img').src = slides[idx];
+                        lb.style.display = 'flex';
+                    };
+                    window.closeDocentraLightbox = function(){
+                        document.getElementById('docentra-lightbox').style.display = 'none';
+                    };
+                    window.stepDocentraLightbox = function(d){
+                        idx = (idx + d + slides.length) % slides.length;
+                        document.getElementById('docentra-lightbox-img').src = slides[idx];
+                    };
+                    document.addEventListener('keydown', function(e){
+                        var lb = document.getElementById('docentra-lightbox');
+                        if (!lb || lb.style.display !== 'flex') return;
+                        if (e.key === 'Escape') closeDocentraLightbox();
+                        if (e.key === 'ArrowRight') stepDocentraLightbox(1);
+                        if (e.key === 'ArrowLeft') stepDocentraLightbox(-1);
+                    });
+                })();
+            </script>
         </section>
 
         <!-- ===================== HOW IT WORKS ===================== -->

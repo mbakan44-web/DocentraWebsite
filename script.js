@@ -1677,6 +1677,7 @@ if (canvas) {
 window.switchMockupTab = function(tabName) {
     const views = {
         'dashboard': document.getElementById('mockup-dashboard-view'),
+        'flipbook': document.getElementById('mockup-flipbook-view'),
         'reader': document.getElementById('mockup-reader-view'),
         'ocr': document.getElementById('mockup-ocr-view'),
         'watermark': document.getElementById('mockup-watermark-view'),
@@ -1690,7 +1691,7 @@ window.switchMockupTab = function(tabName) {
         }
     });
 
-    const tabOrder = ['dashboard', 'reader', 'ocr', 'watermark', 'metadata'];
+    const tabOrder = ['dashboard', 'flipbook', 'reader', 'ocr', 'watermark', 'metadata'];
     tabs.forEach((tab, index) => {
         if (tabOrder[index] === tabName) {
             tab.classList.add('active');
